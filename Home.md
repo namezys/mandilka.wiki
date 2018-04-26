@@ -1,6 +1,6 @@
 Welcome to the mandilka wiki!
 
-We're developing this amazing staff for our LGBT student project.
+We're developing this amazing staff for our student project.
 
 * Project language: English
 * Programming language: python 3.5 or greater
